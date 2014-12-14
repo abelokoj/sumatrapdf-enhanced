@@ -1,6 +1,5 @@
 {
     'variables': {
-        #'nasm_path': '<(DEPTH)/bin/nasm.exe',
         'shared_generated_dir': '<(SHARED_INTERMEDIATE_DIR)',
         'conditions': [
           [ 'OS=="win"', {
