@@ -1,3 +1,6 @@
+/* Copyright 2019 the SumatraPDF project authors (see AUTHORS file).
+   License: Simplified BSD (see COPYING.BSD) */
+
 #include "utils/BaseUtil.h"
 #include "TreeCtrl.h"
 #include "utils/WinUtil.h"
@@ -22,7 +25,7 @@ void TreeViewExpandRecursively(HWND hTree, HTREEITEM hItem, UINT flag, bool subt
 
 static LRESULT CALLBACK TreeParentProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp, UINT_PTR subclassId, DWORD_PTR data) {
     CrashIf(subclassId != SUBCLASS_ID); // this proc is only used in one subclass
-    TreeCtrl* w = (TreeCtrl*)data;
+    auto* w = (TreeCtrl*)data;
     CrashIf(GetParent(w->hwnd) != (HWND)hwnd);
     if (msg == WM_NOTIFY) {
         NMTREEVIEWW* nm = reinterpret_cast<NMTREEVIEWW*>(lp);
@@ -67,7 +70,7 @@ static bool HandleKey(HWND hwnd, WPARAM wp) {
 
 static LRESULT CALLBACK TreeProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp, UINT_PTR uIdSubclass, DWORD_PTR dwRefData) {
     UNUSED(uIdSubclass);
-    TreeCtrl* w = (TreeCtrl*)dwRefData;
+    auto* w = (TreeCtrl*)dwRefData;
     CrashIf(w->hwnd != (HWND)hwnd);
 
     if (w->preFilter) {
