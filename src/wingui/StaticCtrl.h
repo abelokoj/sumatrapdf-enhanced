@@ -2,7 +2,6 @@
    License: Simplified BSD (see COPYING.BSD) */
 
 struct StaticCtrl : public WindowBase {
-
     StaticCtrl(HWND parent);
     ~StaticCtrl() override;
     bool Create() override;

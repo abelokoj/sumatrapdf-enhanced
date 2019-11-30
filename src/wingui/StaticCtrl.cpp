@@ -13,6 +13,14 @@
 
 Kind kindStatic = "static";
 
+bool IsStatic(Kind kind) {
+    return kind == kindStatic;
+}
+
+bool IsStatic(ILayout* l) {
+    return IsLayoutOfKind(l, kindStatic);
+}
+
 StaticCtrl::StaticCtrl(HWND p) : WindowBase(p) {
     dwStyle = WS_CHILD | WS_VISIBLE;
     winClass = WC_STATICW;
@@ -57,12 +65,4 @@ LRESULT StaticCtrl::WndProcParent(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp, boo
 
 ILayout* NewStaticLayout(StaticCtrl* b) {
     return new WindowBaseLayout(b, kindStatic);
-}
-
-bool IsStatic(Kind kind) {
-    return kind == kindStatic;
-}
-
-bool IsStatic(ILayout* l) {
-    return IsLayoutOfKind(l, kindStatic);
 }
