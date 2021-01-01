@@ -20,12 +20,6 @@ jobs:
           # needed to calc build number via git log --oneline
           fetch-depth: 0
 
-      - name: Initialize CodeQL for C++
-        uses: github/codeql-action/init@v1
-        with:
-          languages: cpp
-          queries: security-and-quality
-
       - name: Build
         env:
           CERT_PWD: ${{ secrets.CERT_PWD }}
@@ -39,6 +33,3 @@ jobs:
           SPACES_KEY: ${{ secrets.SPACES_KEY }}
           SPACES_SECRET: ${{ secrets.SPACES_SECRET }}
         run: .\doit.bat -ci-upload
-
-      - name: Perform CodeQL Analysis
-        uses: github/codeql-action/analyze@v1
