@@ -177,6 +177,9 @@
     <ClInclude Include="..\mupdf\include\mupdf\fitz\tree.h">
       <Filter>mupdf\include\mupdf\fitz</Filter>
     </ClInclude>
+    <ClInclude Include="..\mupdf\include\mupdf\fitz\types.h">
+      <Filter>mupdf\include\mupdf\fitz</Filter>
+    </ClInclude>
     <ClInclude Include="..\mupdf\include\mupdf\fitz\util.h">
       <Filter>mupdf\include\mupdf\fitz</Filter>
     </ClInclude>
