@@ -8,6 +8,8 @@ github.com/klauspost/compress v1.18.0 h1:c/Cqfb0r+Yi+JtIEq73FWXVkRonBlf0CRNYc8Zt
 github.com/klauspost/compress v1.18.0/go.mod h1:2Pp+KzxcywXVXMr50+X0Q/Lsb43OQHYWRCY2AiWywWQ=
 github.com/pmezard/go-difflib v1.0.0 h1:4DBwDE0NGyQoBHbLQYPwSUPoCMWR5BEzIk/f1lZbAQM=
 github.com/pmezard/go-difflib v1.0.0/go.mod h1:iKH77koFhYxTK1pcRnkKkqfTogsbg7gZNVY4sRDYZ/4=
+github.com/rodrigocfd/windigo v0.0.0-20230404010522-c27b4f427b06 h1:IBF7vPdWWceV9SFxZK92vbhLCCOSBFPTuw3OfkskPCY=
+github.com/rodrigocfd/windigo v0.0.0-20230404010522-c27b4f427b06/go.mod h1:3zHhLYU08CkrMx5cdPlmC1HObT8fSldWtfS8cnSRzYo=
 github.com/rodrigocfd/windigo v0.2.0 h1:BsV8bf9/ave8qhi3qklxSb3Mdw7XfUFTPZI/j8EdLJ4=
 github.com/rodrigocfd/windigo v0.2.0/go.mod h1:3zHhLYU08CkrMx5cdPlmC1HObT8fSldWtfS8cnSRzYo=
 github.com/xyproto/randomstring v1.0.5 h1:YtlWPoRdgMu3NZtP45drfy1GKoojuR7hmRcnhZqKjWU=
